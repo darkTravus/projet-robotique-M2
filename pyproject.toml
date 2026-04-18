@@ -1,0 +1,28 @@
+[project]
+name = "robot-survivor"
+version = "0.1.0"
+description = "Robot Survivor (2045) - Pygame robot simulation MVC"
+authors = [{name="Student"}]
+requires-python = ">=3.11"
+dependencies = [
+    "pygame",
+]
+
+[project.scripts]
+robot-survivor = "robot_survivor.main:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff"
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E","F","I","UP","B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

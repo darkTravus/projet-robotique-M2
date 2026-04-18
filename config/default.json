@@ -1,0 +1,95 @@
+{
+  "world": {
+    "width": 22.0,
+    "height": 16.0,
+    "scale": 40
+  },
+  "fps": 60,
+  "robot": {
+    "hp": 100,
+    "radius": 0.45,
+    "v_max": 3.0,
+    "w_max": 2.5
+  },
+  "zombie": {
+    "hp": 4,
+    "damage": 1,
+    "speed": 1.2,
+    "radius": 0.35
+  },
+  "boss": {
+    "hp": 10,
+    "damage": 3,
+    "speed": 1.8,
+    "radius": 0.55
+  },
+  "combat": {
+    "robot_damage": 2,
+    "attack_range": 1.2,
+    "cd_robot": 0.35,
+    "cd_zombie": 0.8,
+    "cd_boss": 0.6,
+    "ammo_initial": 10,
+    "ammo_max": 20,
+    "ammo_critical": 5,
+    "projectile_speed": 8.0,
+    "projectile_lifespan": 2.0,
+    "projectile_damage": 2
+  },
+  "energy": {
+    "max": 100,
+    "move_drain": 8,
+    "rot_drain": 2,
+    "attack_cost": 15,
+    "regen_idle": 6
+  },
+  "ai": {
+    "debug_logs": true,
+    "log_interval": 0.35
+  },
+  "slow": {
+    "normal": 1.5,
+    "boss": 3.0
+  },
+  "spawn": {
+    "zombies": 8,
+    "boss": true,
+    "single_wave": false,
+    "respawn_delay": 5.0,
+    "zombie_types": [
+      {"type": "normal", "count": 4},
+      {"type": "fast", "count": 2},
+      {"type": "tank", "count": 1},
+      {"type": "lurker", "count": 1}
+    ]
+  },
+  "obstacles": {
+    "pattern": "walls",
+    "count": 16,
+    "decorations": 5,
+    "max_placement_attempts": 20,
+    "zones_x": 2,
+    "zones_y": 2,
+    "destructible_count": 4,
+    "destructible_hp": 5,
+    "destructible_radius_min": 0.3,
+    "destructible_radius_max": 0.7,
+    "camera_count": 2,
+    "camera_radius_min": 0.5,
+    "camera_radius_max": 1.0,
+    "types": ["circle", "rectangle"],
+    "radius_min": 0.4,
+    "radius_max": 1.2,
+    "rect_width_min": 1.0,
+    "rect_width_max": 2.5,
+    "rect_height_min": 0.8,
+    "rect_height_max": 2.0,
+    "wall_width": 0.5,
+    "wall_length": 5.0,
+    "corridor_width": 2.5,
+    "wall_thickness": 0.6,
+    "grid_cols": 3,
+    "grid_rows": 2,
+    "grid_fill": 0.5
+  }
+}
